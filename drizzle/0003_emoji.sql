@@ -1,0 +1,1 @@
+ALTER TABLE `registered_blocks` ADD `emoji` text;

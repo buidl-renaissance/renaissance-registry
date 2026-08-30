@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1768596825064,
+      "tag": "0000_lame_moira_mactaggert",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1788104685942,
+      "tag": "0002_opposite_rafael_vega",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1788130719589,
+      "tag": "0003_emoji",
+      "breakpoints": true
+    }
+  ]
+}
