@@ -166,6 +166,15 @@ export const SEED_LISTINGS: SeedListing[] = [
     emoji: '🧗',
   },
   {
+    name: 'Zenith Studio Wellness',
+    websiteUrl: 'https://zenithstudiowellness.com/events-%26-private-bookings',
+    description: 'Immersive sound baths and rest therapy at the Russell Industrial Center (1600 Clay St, Building 1, Suite 144). Book events and private sessions.',
+    category: 'fitness',
+    tags: ['sound-bath', 'wellness', 'russell-industrial-center'],
+    accentColor: '#FF3DE2',
+    emoji: '🔔',
+  },
+  {
     name: 'Parking',
     websiteUrl: 'https://buymyspot.com/detroit',
     description: 'Find and reserve parking spots in Detroit.',
