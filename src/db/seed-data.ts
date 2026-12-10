@@ -4,6 +4,8 @@ import { ProtocolId } from '@/lib/protocols';
 export interface SeedListing {
   name: string;
   websiteUrl: string;
+  /** Earlier URLs for this listing; an existing row at one of these is moved to `websiteUrl` instead of duplicated. */
+  previousWebsiteUrls?: string[];
   description: string;
   category: RegistryCategory;
   tags?: string[];
@@ -167,7 +169,8 @@ export const SEED_LISTINGS: SeedListing[] = [
   },
   {
     name: 'Zenith Studio Wellness',
-    websiteUrl: 'https://zenithstudiowellness.com/events-%26-private-bookings',
+    websiteUrl: 'https://zenith-studio-wellness.vercel.app/',
+    previousWebsiteUrls: ['https://zenithstudiowellness.com/events-%26-private-bookings'],
     description: 'Immersive sound baths and rest therapy at the Russell Industrial Center (1600 Clay St, Building 1, Suite 144). Book events and private sessions.',
     category: 'fitness',
     tags: ['sound-bath', 'wellness', 'russell-industrial-center'],

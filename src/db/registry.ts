@@ -221,6 +221,7 @@ export async function updateBlock(
   slug: string,
   patch: Partial<{
     name: string;
+    websiteUrl: string;
     description: string | null;
     iconUrl: string | null;
     emoji: string | null;
@@ -236,6 +237,7 @@ export async function updateBlock(
 
   const updateData: Record<string, unknown> = { updatedAt: new Date() };
   if (patch.name !== undefined) updateData.name = patch.name;
+  if (patch.websiteUrl !== undefined) updateData.websiteUrl = patch.websiteUrl.trim();
   if (patch.description !== undefined) updateData.description = patch.description;
   if (patch.iconUrl !== undefined) updateData.iconUrl = patch.iconUrl;
   if (patch.emoji !== undefined) updateData.emoji = patch.emoji;

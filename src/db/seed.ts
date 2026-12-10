@@ -11,6 +11,18 @@ export async function seedRegistry(): Promise<number> {
       }
       continue;
     }
+
+    let moved = false;
+    for (const previousUrl of listing.previousWebsiteUrls ?? []) {
+      const previous = await getBlockByWebsiteUrl(previousUrl);
+      if (previous) {
+        await updateBlock(previous.slug, { websiteUrl: listing.websiteUrl });
+        moved = true;
+        break;
+      }
+    }
+    if (moved) continue;
+
     await createBlock(listing);
     created += 1;
   }
