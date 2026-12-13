@@ -44,7 +44,7 @@ GET /api/registry/{slug}
 GET /api/registry/blocks
 GET /api/registry/blocks/{slug}
 
-The same members are on the site at `/russell-industrial-center`. Seeded members include Black Heart Gallery ([black-heart-gallery.vercel.app](https://black-heart-gallery.vercel.app/)), Detroit Urban Artifacts ([detroit-urban-artifacts.vercel.app](https://detroit-urban-artifacts.vercel.app/)), What Up Doe Certified ([what-up-doe-certified.vercel.app](https://what-up-doe-certified.vercel.app/)), BJ Stern ([bj-stern.vercel.app](https://bj-stern.vercel.app/)), Detroit Pot Shop ([pot-shop-dusky.vercel.app](https://pot-shop-dusky.vercel.app/)), and Ape's Clubhouse ([apes-clubhouse.vercel.app](https://apes-clubhouse.vercel.app/)), each pointing at that deployed site with its logo.
+The same members are on the site at `/russell-industrial-center`. Seeded members include Black Heart Gallery ([black-heart-gallery.vercel.app](https://black-heart-gallery.vercel.app/)), Detroit Urban Artifacts ([detroit-urban-artifacts.vercel.app](https://detroit-urban-artifacts.vercel.app/)), What Up Doe Certified ([what-up-doe-certified.vercel.app](https://what-up-doe-certified.vercel.app/)), BJ Stern ([bj-stern.vercel.app](https://bj-stern.vercel.app/)), Detroit Pot Shop ([pot-shop-dusky.vercel.app](https://pot-shop-dusky.vercel.app/)), Ape's Clubhouse ([apes-clubhouse.vercel.app](https://apes-clubhouse.vercel.app/)), and Go Take Media ([go-take-media.vercel.app](https://go-take-media.vercel.app/)), each pointing at that deployed site with its logo.
 ```
 
 App listings include `websiteUrl`, `integrationLevel`, and `connectedProtocols`.

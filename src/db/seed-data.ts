@@ -275,4 +275,14 @@ export const SEED_LISTINGS: SeedListing[] = [
     tags: ['fitness', 'russell-industrial-center'],
     iconUrl: blockLogoUrl('apes-clubhouse.png'),
   },
+  {
+    name: 'Go Take Media',
+    websiteUrl: 'https://go-take-media.vercel.app/',
+    previousWebsiteUrls: ['https://www.gotakemedia.com/'],
+    description:
+      'Detroit creative agency and production studio. Russell Industrial Center, Building 1, unit 1-404.',
+    category: 'other',
+    tags: ['production', 'russell-industrial-center'],
+    iconUrl: blockLogoUrl('go-take-media.webp'),
+  },
 ];

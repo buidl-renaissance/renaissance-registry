@@ -141,6 +141,16 @@ export const CITY_BLOCKS: CityBlockSeed[] = [
         category: 'fitness',
         tags: ['fitness', 'russell-industrial-center'],
       },
+      {
+        slug: 'go-take-media',
+        name: 'Go Take Media',
+        websiteUrl: 'https://go-take-media.vercel.app/',
+        logoFile: 'go-take-media.webp',
+        description:
+          'Detroit creative agency and production studio. Russell Industrial Center, Building 1, unit 1-404.',
+        category: 'other',
+        tags: ['production', 'russell-industrial-center'],
+      },
     ],
   },
 ];
