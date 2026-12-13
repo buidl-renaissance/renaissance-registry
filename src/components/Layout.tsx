@@ -26,6 +26,7 @@ export function Layout({
         </Brand>
         <Nav>
           <NavLink href="/">Browse</NavLink>
+          <NavLink href="/russell-industrial-center">Russell</NavLink>
           <NavLink href="/add">Add</NavLink>
           {user ? (
             <NavLink href="/dashboard">Mine</NavLink>

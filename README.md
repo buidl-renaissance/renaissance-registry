@@ -27,6 +27,7 @@ Open [http://localhost:3000](http://localhost:3000).
 | Path | What it is |
 | --- | --- |
 | `/` | Public catalog |
+| `/russell-industrial-center` | Russell Industrial Center block members |
 | `/add` | Submit a website (sign-in required) |
 | `/b/[slug]` | Listing + integration ladder |
 | `/dashboard` | Listings you own or submitted |
@@ -42,6 +43,8 @@ GET /api/registry?q=yoga&category=fitness&integrationLevel=website
 GET /api/registry/{slug}
 GET /api/registry/blocks
 GET /api/registry/blocks/{slug}
+
+The same members are on the site at `/russell-industrial-center`.
 ```
 
 App listings include `websiteUrl`, `integrationLevel`, and `connectedProtocols`.
