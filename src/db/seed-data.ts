@@ -218,4 +218,23 @@ export const SEED_LISTINGS: SeedListing[] = [
     accentColor: '#1AA6A6',
     iconUrl: blockLogoUrl('michigan-glass-project.png'),
   },
+  {
+    name: 'Black Heart Gallery',
+    websiteUrl: 'https://theblackheartgallery.com/',
+    description:
+      'Black Heart Gallery is an industrial contemporary fine art gallery and creative health and wellness space in Detroit. 1600 Clay St., #101. Hours: by appointment only.',
+    category: 'arts',
+    tags: ['gallery', 'russell-industrial-center'],
+    accentColor: '#111111',
+    iconUrl: blockLogoUrl('black-heart-gallery.jpg'),
+  },
+  {
+    name: 'Detroit Urban Artifacts',
+    websiteUrl: 'https://www.detroiturbanartifacts.com/',
+    description:
+      'At Detroit Urban Artifacts, we buy and sell salvage antiques, architectural salvage and repurposed materials from the Detroit area. 1600 Clay Street #119, inside the Russell Industrial Center. Store hours are on Facebook and Instagram.',
+    category: 'other',
+    tags: ['antiques', 'salvage', 'russell-industrial-center'],
+    iconUrl: blockLogoUrl('detroit-urban-artifacts.jpg'),
+  },
 ];
