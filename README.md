@@ -44,7 +44,7 @@ GET /api/registry/{slug}
 GET /api/registry/blocks
 GET /api/registry/blocks/{slug}
 
-The same members are on the site at `/russell-industrial-center`. Seeded members include Black Heart Gallery ([theblackheartgallery.com](https://theblackheartgallery.com/)) and Detroit Urban Artifacts ([detroit-urban-artifacts.vercel.app](https://detroit-urban-artifacts.vercel.app/)), each pointing at that public page with its logo.
+The same members are on the site at `/russell-industrial-center`. Seeded members include Black Heart Gallery ([black-heart-gallery.vercel.app](https://black-heart-gallery.vercel.app/)) and Detroit Urban Artifacts ([detroit-urban-artifacts.vercel.app](https://detroit-urban-artifacts.vercel.app/)), each pointing at that public page with its logo.
 ```
 
 App listings include `websiteUrl`, `integrationLevel`, and `connectedProtocols`.

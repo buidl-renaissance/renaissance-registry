@@ -83,7 +83,7 @@ export const CITY_BLOCKS: CityBlockSeed[] = [
       {
         slug: 'black-heart-gallery',
         name: 'Black Heart Gallery',
-        websiteUrl: 'https://theblackheartgallery.com/',
+        websiteUrl: 'https://black-heart-gallery.vercel.app/',
         logoFile: 'black-heart-gallery.jpg',
         description:
           'Black Heart Gallery is an industrial contemporary fine art gallery and creative health and wellness space in Detroit. 1600 Clay St., #101. Hours: by appointment only.',

@@ -220,7 +220,8 @@ export const SEED_LISTINGS: SeedListing[] = [
   },
   {
     name: 'Black Heart Gallery',
-    websiteUrl: 'https://theblackheartgallery.com/',
+    websiteUrl: 'https://black-heart-gallery.vercel.app/',
+    previousWebsiteUrls: ['https://theblackheartgallery.com/'],
     description:
       'Black Heart Gallery is an industrial contemporary fine art gallery and creative health and wellness space in Detroit. 1600 Clay St., #101. Hours: by appointment only.',
     category: 'arts',
