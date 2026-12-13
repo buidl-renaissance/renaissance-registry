@@ -23,6 +23,7 @@ export async function seedRegistry(): Promise<number> {
         await updateBlock(previous.slug, {
           websiteUrl: listing.websiteUrl,
           ...(listing.iconUrl ? { iconUrl: listing.iconUrl } : {}),
+          ...(listing.description ? { description: listing.description } : {}),
         });
         moved = true;
         break;

@@ -94,10 +94,10 @@ export const CITY_BLOCKS: CityBlockSeed[] = [
       {
         slug: 'detroit-urban-artifacts',
         name: 'Detroit Urban Artifacts',
-        websiteUrl: 'https://www.detroiturbanartifacts.com/',
+        websiteUrl: 'https://detroit-urban-artifacts.vercel.app/',
         logoFile: 'detroit-urban-artifacts.jpg',
         description:
-          'At Detroit Urban Artifacts, we buy and sell salvage antiques, architectural salvage and repurposed materials from the Detroit area. 1600 Clay Street #119, inside the Russell Industrial Center. Store hours are on Facebook and Instagram.',
+          'Antiques, vintage, and architectural salvage inside the Russell Industrial Center. 1600 Clay Street, #119, Detroit. Friday through Sunday, 10–6.',
         category: 'other',
         tags: ['antiques', 'salvage', 'russell-industrial-center'],
       },
