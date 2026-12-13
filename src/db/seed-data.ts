@@ -1,5 +1,6 @@
 import { RegistryCategory } from '@/types/registry';
 import { ProtocolId } from '@/lib/protocols';
+import { blockLogoUrl, MICHIGAN_GLASS_WEBSITE } from './block-seed-data';
 
 export interface SeedListing {
   name: string;
@@ -11,6 +12,7 @@ export interface SeedListing {
   tags?: string[];
   accentColor?: string;
   emoji?: string;
+  iconUrl?: string;
   featured?: boolean;
   integrationLevel?: 'website' | 'claimed' | 'connected';
   connectedProtocols?: ProtocolId[];
@@ -176,6 +178,7 @@ export const SEED_LISTINGS: SeedListing[] = [
     tags: ['sound-bath', 'wellness', 'russell-industrial-center'],
     accentColor: '#FF3DE2',
     emoji: '🔔',
+    iconUrl: 'https://registry.builddetroit.xyz/block-logos/zenith-studio-wellness.jpg',
   },
   {
     name: 'Parking',
@@ -184,5 +187,35 @@ export const SEED_LISTINGS: SeedListing[] = [
     category: 'tools',
     accentColor: '#10B981',
     emoji: '🅿️',
+  },
+  {
+    name: 'Detroit Media Vault',
+    websiteUrl: 'https://detroit-media-vault.vercel.app/',
+    description:
+      'Located in Detroit’s historic Russell Industrial Center, Detroit Media Vault is a book and physical media store with a continually refreshed stock of over 25,000 items. Books for $1 or less.',
+    category: 'other',
+    tags: ['books', 'media', 'russell-industrial-center'],
+    accentColor: '#FC7854',
+    iconUrl: blockLogoUrl('detroit-media-vault.jpg'),
+  },
+  {
+    name: 'Easy Day Boxing Gym',
+    websiteUrl: 'https://easy-day-boxing-gym.vercel.app/',
+    description:
+      'Strength meets strategy, and movement fuels mindset. Russell Industrial Complex, 1600 Clay St, Building 1, Unit 136, Detroit, MI 48211.',
+    category: 'fitness',
+    tags: ['boxing', 'russell-industrial-center'],
+    accentColor: '#F5C518',
+    iconUrl: blockLogoUrl('easy-day-boxing-gym.jpg'),
+  },
+  {
+    name: 'Michigan Glass Project',
+    websiteUrl: MICHIGAN_GLASS_WEBSITE,
+    description:
+      'A live art, glassblowing, and music festival in Detroit. Founded in 2012 as a community of artists creating art that gives back. The 2024 festival schedule lists June 21–23 at the Russell Industrial Center.',
+    category: 'arts',
+    tags: ['glass', 'music', 'russell-industrial-center'],
+    accentColor: '#1AA6A6',
+    iconUrl: blockLogoUrl('michigan-glass-project.png'),
   },
 ];

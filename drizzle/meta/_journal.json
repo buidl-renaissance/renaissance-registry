@@ -22,6 +22,13 @@
       "when": 1788130719589,
       "tag": "0003_emoji",
       "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1788140000000,
+      "tag": "0004_city_blocks",
+      "breakpoints": true
     }
   ]
 }

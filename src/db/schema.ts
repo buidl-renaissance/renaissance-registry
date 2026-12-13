@@ -1,4 +1,4 @@
-import { sqliteTable, text, integer } from 'drizzle-orm/sqlite-core';
+import { sqliteTable, text, integer, uniqueIndex } from 'drizzle-orm/sqlite-core';
 import { sql } from 'drizzle-orm';
 import {
   REGISTRY_CATEGORIES,
@@ -75,3 +75,37 @@ export const registeredBlocks = sqliteTable('registered_blocks', {
 
 export type RegisteredBlock = typeof registeredBlocks.$inferSelect;
 export type NewRegisteredBlock = typeof registeredBlocks.$inferInsert;
+
+/**
+ * A city block (a place, such as the Russell Industrial Center) that apps can join.
+ * Distinct from `registered_blocks`, which are the apps themselves.
+ */
+export const cityBlocks = sqliteTable('city_blocks', {
+  id: text('id').primaryKey(),
+  slug: text('slug').notNull().unique(),
+  name: text('name').notNull(),
+  createdAt: integer('created_at', { mode: 'timestamp' }).default(sql`(strftime('%s', 'now'))`).notNull(),
+  updatedAt: integer('updated_at', { mode: 'timestamp' }).default(sql`(strftime('%s', 'now'))`).notNull(),
+});
+
+export const cityBlockMembers = sqliteTable(
+  'city_block_members',
+  {
+    id: text('id').primaryKey(),
+    blockId: text('block_id')
+      .notNull()
+      .references(() => cityBlocks.id),
+    slug: text('slug').notNull(),
+    name: text('name').notNull(),
+    websiteUrl: text('website_url').notNull(),
+    logoUrl: text('logo_url').notNull(),
+    sortOrder: integer('sort_order').notNull().default(0),
+    appId: text('app_id').references(() => registeredBlocks.id),
+    createdAt: integer('created_at', { mode: 'timestamp' }).default(sql`(strftime('%s', 'now'))`).notNull(),
+    updatedAt: integer('updated_at', { mode: 'timestamp' }).default(sql`(strftime('%s', 'now'))`).notNull(),
+  },
+  (table) => [uniqueIndex('city_block_members_block_slug').on(table.blockId, table.slug)]
+);
+
+export type CityBlock = typeof cityBlocks.$inferSelect;
+export type CityBlockMember = typeof cityBlockMembers.$inferSelect;

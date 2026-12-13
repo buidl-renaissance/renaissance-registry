@@ -40,9 +40,32 @@ Other surfaces (including the Renaissance City app) can read the catalog:
 GET /api/registry
 GET /api/registry?q=yoga&category=fitness&integrationLevel=website
 GET /api/registry/{slug}
+GET /api/registry/blocks
+GET /api/registry/blocks/{slug}
 ```
 
-Responses include `websiteUrl`, `integrationLevel`, and `connectedProtocols`.
+App listings include `websiteUrl`, `integrationLevel`, and `connectedProtocols`.
+
+A **city block** is a place apps can join. Russell Industrial Center is the first one. `GET /api/registry/blocks/russell-industrial-center` returns:
+
+```json
+{
+  "block": {
+    "slug": "russell-industrial-center",
+    "name": "Russell Industrial Center",
+    "members": [
+      {
+        "slug": "zenith-studio-wellness",
+        "name": "Zenith Studio Wellness",
+        "websiteUrl": "https://zenith-studio-wellness.vercel.app/",
+        "logoUrl": "https://registry.builddetroit.xyz/block-logos/zenith-studio-wellness.jpg"
+      }
+    ]
+  }
+}
+```
+
+Each member has a `name`, `websiteUrl`, and `logoUrl` (a real logo image). Signed-in users can register another app with `POST /api/registry/blocks/{slug}/members` and `{ "name", "websiteUrl", "logoUrl" }`.
 
 ## Seed
 
