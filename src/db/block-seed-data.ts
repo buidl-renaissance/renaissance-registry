@@ -101,6 +101,46 @@ export const CITY_BLOCKS: CityBlockSeed[] = [
         category: 'other',
         tags: ['antiques', 'salvage', 'russell-industrial-center'],
       },
+      {
+        slug: 'what-up-doe-certified',
+        name: 'What Up Doe Certified',
+        websiteUrl: 'https://what-up-doe-certified.vercel.app/',
+        logoFile: 'what-up-doe-certified.png',
+        description:
+          'Clothing shop at the Russell Industrial Center, Building 1, unit 1-115, 1600 Clay, Detroit.',
+        category: 'other',
+        tags: ['clothing', 'russell-industrial-center'],
+      },
+      {
+        slug: 'bj-stern',
+        name: 'BJ Stern',
+        websiteUrl: 'https://bj-stern.vercel.app/',
+        logoFile: 'bj-stern.jpg',
+        description:
+          'Detroit mixed-media artist. Russell Industrial Center, Building 2, unit 2-323, 1600 Clay Street.',
+        category: 'arts',
+        tags: ['art', 'russell-industrial-center'],
+      },
+      {
+        slug: 'pot-shop',
+        name: 'Detroit Pot Shop',
+        websiteUrl: 'https://pot-shop-dusky.vercel.app/',
+        logoFile: 'pot-shop.png',
+        description:
+          'Sydni Oliver’s ceramic studio. Russell Industrial Center, Building 2, unit 2-211A, 1600 Clay Street, Detroit.',
+        category: 'arts',
+        tags: ['ceramics', 'russell-industrial-center'],
+      },
+      {
+        slug: 'apes-clubhouse',
+        name: "Ape's Clubhouse",
+        websiteUrl: 'https://apes-clubhouse.vercel.app/',
+        logoFile: 'apes-clubhouse.png',
+        description:
+          'Jungle themed fitness classes. Russell Industrial Center, Building 2, unit 204, 1600 Clay Street, Detroit.',
+        category: 'fitness',
+        tags: ['fitness', 'russell-industrial-center'],
+      },
     ],
   },
 ];
